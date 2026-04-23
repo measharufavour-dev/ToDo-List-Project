@@ -12,7 +12,7 @@ btn.addEventListener("click", function () {
 function showTodos() {
   lists.innerHTML = todos
     .map(
-      (todo, index) => `<ol> <li> <h1> ${todo}   </h1>
+      (todo, index) => ` <ol> <li> <h1> ${todo}   </h1>
      <button class="del-btn" data-index=${index}>Delete</button>
     </li></ol>
    `,
