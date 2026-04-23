@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 6rem 20rem;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: fit-content;
+  background-color: black;
+  color: white;
+  padding-left: 5rem;
+  padding-right: 5rem;
+  padding-top: 4rem;
+  padding-bottom: 6rem;
+}
+h2 {
+  padding: 1rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+input {
+  padding: 1rem;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  width: 20vw;
+}
+button {
+  padding: 1rem;
+  border: none;
+  outline: none;
+  border-radius: 8px;
+  width: 8vw;
+  background-color: yellow;
+  font-weight: 600;
+}
+.del-btn {
+  width: 5vw;
+  font-size: 12px;
+  padding: 0.3rem 0.6rem;
+  background-color: rgba(255, 0, 0, 0.523);
+}
+
+ol li {
+  padding: 0.5rem;
+  list-style-type: circle;
+  text-transform: capitalize;
+}
+li h1 {
+  font-size: 16px;
+  padding: 0.5rem;
+}
